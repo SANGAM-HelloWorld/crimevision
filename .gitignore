@@ -1,0 +1,70 @@
+# ---------- Secrets ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ---------- Node / Frontend ----------
+node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- Storage / Runtime data ----------
+storage/originals/*
+storage/working/*
+storage/derived/*
+storage/reports/*
+!storage/originals/.gitkeep
+!storage/working/.gitkeep
+!storage/derived/.gitkeep
+!storage/reports/.gitkeep
+
+# ---------- Model weights ----------
+models/*
+!models/.gitkeep
+
+# ---------- Vector DB ----------
+chroma_data/*
+!chroma_data/.gitkeep
+
+# ---------- IDE / OS ----------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Logs / temp ----------
+*.log
+logs/
+tmp/
+.cache/
+# ---------- Local test artifacts ----------
+test-evidence*.txt
+test-evidence*.png
+test-evidence*.mp4
